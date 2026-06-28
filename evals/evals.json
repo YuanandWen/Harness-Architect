@@ -1,0 +1,44 @@
+{
+  "skill_name": "harness-architect",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我准备做一个 AI SaaS，面向企业法务团队。需要登录、组织空间、多租户、Stripe 订阅、文件上传、RAG 问答、后台任务、审计日志。请在当前空仓库里搭建项目 foundation，前端用 Next.js，后端用 FastAPI，数据库 PostgreSQL。",
+      "expected_output": "Creates a monorepo harness with apps/web, services/api, services/worker or equivalent async area, packages/shared/config/database as justified, docs for requirements/architecture/api/database/security/prompts/decisions, CLAUDE.md, AGENTS.md, tests separation, CI/CD baseline, and routes Next.js/FastAPI internals to their bootstrap skills.",
+      "files": [],
+      "assertions": [
+        "Creates project-specific CLAUDE.md and AGENTS.md rather than empty placeholders.",
+        "Separates frontend, backend, worker, docs, tests, packages, and infra concerns.",
+        "Includes AI-specific docs such as prompts or evaluation/RAG notes.",
+        "Records key architecture decisions in docs/decisions.",
+        "Does not create unrelated mobile or desktop app directories."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我要做一个个人博客和作品集，内容为主，少量交互，未来可能加 Newsletter。请搭建工程基础，不要搞复杂。",
+      "expected_output": "Chooses a simple content-forward harness, likely Astro or Next/Nuxt if justified, creates docs and root guidance, avoids unnecessary backend, queues, Kubernetes, Redis, or microservices.",
+      "files": [],
+      "assertions": [
+        "Pushes back against unnecessary backend or microservice complexity.",
+        "Creates a lean apps/web-centered structure.",
+        "Still creates root README, CLAUDE.md, AGENTS.md, docs, and ADR.",
+        "Documents the decision to keep infrastructure simple.",
+        "Does not create services/api unless a real backend requirement is identified."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我们要做一个企业内部 CRM，10 人团队维护，前端 Angular，后端 Spring Boot，要求有 CI、API 文档、数据库迁移、测试目录、工程规范，以及 AI agent 能接手开发的 CLAUDE.md 和 AGENTS.md。",
+      "expected_output": "Creates a production-oriented monorepo harness with Angular app and Spring Boot service areas, docs/standards, API and database docs, separated test layers, CI baseline, AI guidance files, and ADRs.",
+      "files": [],
+      "assertions": [
+        "Routes Angular and Spring Boot internal structures to matching bootstrap skills.",
+        "Creates CI/CD and engineering standards locations.",
+        "Includes API documentation and database migration documentation locations.",
+        "Separates frontend tests, backend tests, e2e, and contract tests.",
+        "Includes project-specific AI agent guidance."
+      ]
+    }
+  ]
+}
